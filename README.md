@@ -20,4 +20,5 @@ Fluid Player is licensed under the MIT License. View the [License File](LICENSE)
 
 ## Changelog
 
-A full list of changes and updates can be found in the project [CHANGELOG](CHANGELOG.md).
+A full list of changes and updates can be found in the project [CHANGELOG](CHANGELOG.
+md).
